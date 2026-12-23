@@ -7,7 +7,7 @@ export function orbit({ onSpot }) {
   const root = $('.orbit'), stage = $('.stage', root), media = $('#orbit-media'), cv = $('#orbit-canvas'), hero = $('.hero');
   const ctx = cv.getContext('2d', { alpha: false }), pin = pinned(root), spots = $$('#spots button');
   const frames = { l: [], p: [] };
-  let key, box, shown = -1, cur = 0, spotAt = -1, arrived = false, heroOff = null;
+  let key, box, shown = -1, cur = 0, spotAt = -1, lastY = -1, rest = 0, arrived = false, heroOff = null;
 
   /* Files arrive coarse-to-fine, so scrubbing works early. They stay compressed; only pictures near the
      current position are decoded, plus every 8th as a fallback, which keeps memory flat on phones. */
@@ -95,7 +95,9 @@ export function orbit({ onSpot }) {
     update(y, dt) {
       if (!pin.near(y)) return;
       const p = clamp(pin.p(y));
-      const goal = calm ? (p > .3 ? SETS[key].n - 1 : 0) : seg(p, .07, .74) * (SETS[key].n - 1);
+      let goal = calm ? (p > .3 ? SETS[key].n - 1 : 0) : seg(p, .07, .74) * (SETS[key].n - 1);
+      // blends look like motion blur while turning, but soft at rest: once scrolling stops, settle on a whole picture
+      rest = y === lastY ? rest + dt : 0; lastY = y; if (rest > .06) goal = Math.round(goal);
       cur += (goal - cur) * (calm ? 1 : 1 - Math.exp(-dt * 14)); if (Math.abs(goal - cur) < .01) cur = goal;
       if (started && Math.round(cur) !== spotAt) { spotAt = Math.round(cur); tend(); }
       if (cur > 0 || shown >= 0) draw(cur);

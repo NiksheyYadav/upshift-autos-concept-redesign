@@ -25,6 +25,10 @@ async function desktop() {
     await at(p, '.orbit', .95); await p.waitForTimeout(700); await p.locator(`[data-spot=${spot}]`).click(); await p.waitForTimeout(1900);
     ok(`desktop: ${spot} opens ${svc}`, await gear(p) === g && await p.evaluate((s) => document.activeElement?.dataset.service === s, svc));
   }
+  const still = () => p.evaluate(() => { const c = document.querySelector('#orbit-canvas'), t = document.createElement('canvas'); t.width = 160; t.height = 90; const x = t.getContext('2d'); x.drawImage(c, 0, 0, 160, 90); return [...x.getImageData(0, 0, 160, 90).data]; });
+  const apart = (a, b) => a.reduce((m, v, i) => Math.max(m, Math.abs(v - b[i])), 0), shots = [];
+  for (const q of [.3995, .4, .4005]) { await at(p, '.orbit', q); await p.waitForTimeout(900); shots.push(await still()); }
+  ok('desktop: car rests on a whole picture, not a blend', apart(shots[0], shots[1]) === 0 && apart(shots[1], shots[2]) === 0);
   await p.evaluate(() => scrollTo(0, 1e7)); await p.waitForTimeout(600); ok('desktop: needle ends at max', Math.abs(await needle(p) - 135) < 1);
   await p.fill('#car', 'BMW M340i 2023'); await p.locator('.quote fieldset label').nth(0).click(); await p.locator('.quote fieldset label').nth(3).click();
   const href = await p.locator('#send').getAttribute('href');

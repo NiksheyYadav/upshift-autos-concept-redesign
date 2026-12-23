@@ -2,6 +2,8 @@
 
 A pitch concept by Nikshey Yadav. Not the live Upshift Autos site, and not commissioned by them.
 
+**Concept preview:** https://upshift-autos-concept.netlify.app
+
 ## Run it
 
 Needs Node 20.19 or newer.
@@ -24,7 +26,8 @@ The tests use your installed Chrome. Set `CHROME` to a browser path to use anoth
 
 ## Before anyone else sees it
 
-- This source is public, but the page is not hosted anywhere. Deploying it, or contacting Upshift, needs Nikshey's yes.
+- The preview link is public, labelled as an unofficial concept and hidden from search engines. Contacting Upshift still needs Nikshey's yes.
+- Netlify does not redeploy on push. Redeploy from Netlify, or link the repository there.
 - `index.html` has `noindex, nofollow`. Keep it while this is a concept. It lowers the Lighthouse SEO score on purpose.
 - The WhatsApp, phone and email links are Upshift's real ones. A message sent from this page reaches them.
 - Sources for every fact and image: `docs/CONTENT-SOURCES.md`.

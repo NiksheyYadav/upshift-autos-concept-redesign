@@ -26,6 +26,8 @@ async function desktop() {
     ok(`desktop: ${spot} opens ${svc}`, await gear(p) === g && await p.evaluate((s) => document.activeElement?.dataset.service === s, svc));
   }
   const still = () => p.evaluate(() => { const c = document.querySelector('#orbit-canvas'), t = document.createElement('canvas'); t.width = 160; t.height = 90; const x = t.getContext('2d'); x.drawImage(c, 0, 0, 160, 90); return [...x.getImageData(0, 0, 160, 90).data]; });
+  // over a real network the pictures may still be arriving, so wait for all of them first
+  await p.waitForFunction(() => performance.getEntriesByType('resource').filter((e) => e.name.includes('/orbit-l/') && e.responseEnd).length >= 63, null, { timeout: 30000 });
   const apart = (a, b) => a.reduce((m, v, i) => Math.max(m, Math.abs(v - b[i])), 0), shots = [];
   for (const q of [.3995, .4, .4005]) { await at(p, '.orbit', q); await p.waitForTimeout(900); shots.push(await still()); }
   ok('desktop: car rests on a whole picture, not a blend', apart(shots[0], shots[1]) === 0 && apart(shots[1], shots[2]) === 0);

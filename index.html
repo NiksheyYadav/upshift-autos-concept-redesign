@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Upshift Autos, a design concept</title>
+<meta name="description" content="A private design concept for Upshift Autos, the PPF, styling, paint and tuning workshop in Ghitorni, New Delhi.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1D0610">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="/img/orbit-p/00.avif" type="image/avif" media="(max-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="preload" as="image" href="/img/orbit-l/00.avif" type="image/avif" media="(min-aspect-ratio: 1/1)" fetchpriority="high">
+<link rel="stylesheet" href="/src/style.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#services">Skip to the services</a>
+<canvas id="streaks" aria-hidden="true"></canvas>
+
+<header class="bar">
+  <a class="bar-logo" href="#top"><img src="/wordmark.svg" alt="Upshift Autos, back to top" width="165" height="32"></a>
+  <nav aria-label="Main">
+    <a href="#services">Services</a>
+    <a href="#film">Film brands</a>
+    <a href="#road">Tracking</a>
+    <a href="#workshop">Workshop</a>
+    <a href="#quote">Get a quote</a>
+  </nav>
+</header>
+
+<div class="gauge" aria-hidden="true">
+  <svg viewBox="0 0 120 120">
+    <circle class="g-face" cx="60" cy="60" r="58"/>
+    <path class="g-track" d="M23.23 96.77A52 52 0 1 1 96.77 96.77" pathLength="100"/>
+    <path class="g-fill" d="M23.23 96.77A52 52 0 1 1 96.77 96.77" pathLength="100"/>
+    <g class="g-ticks"></g>
+    <g class="g-needle"><path d="M58.4 66 59.4 19h1.2l1 47z"/></g>
+    <circle class="g-hub" cx="60" cy="60" r="16"/>
+    <text class="g-gear" x="60" y="67.5">P</text>
+  </svg>
+</div>
+
+<main id="top">
+
+<section class="orbit" aria-label="Introduction">
+  <div class="stage">
+    <div class="media" id="orbit-media">
+      <picture>
+        <source media="(max-aspect-ratio: 1/1)" srcset="/img/orbit-p/00.avif" type="image/avif">
+        <img src="/img/orbit-l/00.avif" alt="A deep red concept car, head-on, under rows of chevron strip lights" width="1440" height="810" fetchpriority="high">
+      </picture>
+      <canvas id="orbit-canvas" aria-hidden="true"></canvas>
+    </div>
+    <div class="ignition" aria-hidden="true"></div>
+
+    <div class="hero">
+      <h1>Protected, styled and painted. Properly.</h1>
+      <div class="hero-side">
+        <p>PPF, body kits, resprays and tuning for premium cars, in our own Delhi workshop.</p>
+        <a class="btn" href="https://wa.me/919800051117" target="_blank" rel="noopener">WhatsApp the workshop</a>
+        <p class="proof">Exclusive Refyned installer. 4.8 on Google. Since 2020.</p>
+      </div>
+    </div>
+
+    <div class="panels">
+      <h2>Start with a panel.</h2>
+      <p>Each point opens the work we do there.</p>
+    </div>
+    <div class="spots" id="spots">
+      <button data-spot="bonnet" data-gear="0" data-service="paint-protection-film"><i></i><span><b>Bonnet</b> Paint protection film</span></button>
+      <button data-spot="bumper" data-gear="1" data-service="carbon-fibre"><i></i><span><b>Bumper</b> Carbon fibre</span></button>
+      <button data-spot="door" data-gear="2" data-service="paint-and-bodyshop"><i></i><span><b>Door</b> Respray</span></button>
+      <button data-spot="wheel" data-gear="2" data-service="paint-and-bodyshop"><i></i><span><b>Wheel</b> Alloys and calipers</span></button>
+      <button data-spot="rear" data-gear="3" data-service="exhaust-systems"><i></i><span><b>Rear</b> Exhaust and tuning</span></button>
+    </div>
+  </div>
+</section>
+
+<section class="gearbox" id="services" aria-labelledby="services-h">
+  <div class="stage">
+    <h2 id="services-h" class="vh">Services</h2>
+    <div class="scenes" aria-hidden="true">
+      <picture data-scene="0"><source media="(max-aspect-ratio: 1/1)" srcset="/img/protect-p.avif"><img src="/img/protect-l.avif" alt="" loading="lazy" width="1920" height="1080"></picture>
+      <picture data-scene="1"><source media="(max-aspect-ratio: 1/1)" srcset="/img/restyle-p.avif"><img src="/img/restyle-l.avif" alt="" loading="lazy" width="1920" height="1080"></picture>
+      <picture data-scene="2"><source media="(max-aspect-ratio: 1/1)" srcset="/img/newpaint-p.avif"><img src="/img/newpaint-l.avif" alt="" loading="lazy" width="1920" height="1080"></picture>
+      <picture data-scene="3"><source media="(max-aspect-ratio: 1/1)" srcset="/img/drive-p.avif"><img src="/img/drive-l.avif" alt="" loading="lazy" width="1920" height="1080"></picture>
+    </div>
+
+    <div class="shifter" role="radiogroup" aria-label="Choose a service area">
+      <div class="gate" aria-hidden="true"><div class="knob"><svg viewBox="0 0 40 40"><path d="m11 22 9-7 9 7M11 29l9-7 9 7"/></svg></div></div>
+      <button role="radio" aria-checked="true" data-g="0"><b>P</b><span>Protect</span></button>
+      <button role="radio" aria-checked="false" tabindex="-1" data-g="1"><b>R</b><span>Restyle</span></button>
+      <button role="radio" aria-checked="false" tabindex="-1" data-g="2"><b>N</b><span>New paint</span></button>
+      <button role="radio" aria-checked="false" tabindex="-1" data-g="3"><b>D</b><span>Drive</span></button>
+    </div>
+
+    <div class="gears">
+      <article data-panel="0" class="on">
+        <h3>Armour you <br class="d">barely see.</h3>
+        <p>Refyned film, fitted by its exclusive installer for South Delhi and Gurgaon. The paint is corrected first where it needs it, the film is laid edge to edge, and every edge is checked under the light.</p>
+        <ul>
+          <li><a data-service="paint-protection-film" href="https://upshiftautosindia.com/services/paint-protection-film" target="_blank" rel="noopener">Paint protection film</a></li>
+          <li><a data-service="colour-and-matte-ppf" href="https://upshiftautosindia.com/services/colour-and-matte-ppf" target="_blank" rel="noopener">Colour and matte PPF</a></li>
+          <li><a data-service="paint-correction" href="https://upshiftautosindia.com/services/paint-correction" target="_blank" rel="noopener">Paint correction</a></li>
+          <li><a data-service="graphene-coating" href="https://upshiftautosindia.com/services/graphene-coating" target="_blank" rel="noopener">Graphene coating</a></li>
+          <li><a data-service="detailing-and-interior" href="https://upshiftautosindia.com/services/detailing-and-interior" target="_blank" rel="noopener">Detailing and interior</a></li>
+        </ul>
+      </article>
+      <article data-panel="1">
+        <h3>Fitted, not <br class="d">stuck on.</h3>
+        <p>Carbon fibre, body kits, facelift conversions and wraps. Every part is test-fitted to the car's own mounting points, and painted parts go through our booth first. Panel gaps are checked, not guessed.</p>
+        <ul>
+          <li><a data-service="carbon-fibre" href="https://upshiftautosindia.com/services/carbon-fibre" target="_blank" rel="noopener">Carbon fibre</a></li>
+          <li><a data-service="body-kits-and-styling" href="https://upshiftautosindia.com/services/body-kits-and-styling" target="_blank" rel="noopener">Body kits and facelifts</a></li>
+          <li><a data-service="vinyl-wraps" href="https://upshiftautosindia.com/services/vinyl-wraps" target="_blank" rel="noopener">Vinyl wraps</a></li>
+        </ul>
+      </article>
+      <article data-panel="2">
+        <h3>Factory standard, <br class="d">under one roof.</h3>
+        <p>Dents, panels, resprays and restoration, matched to the car's paint code in our own booth. Alloys and calipers are refinished there too. Peelable paint is the reversible option.</p>
+        <ul>
+          <li><a data-service="paint-and-bodyshop" href="https://upshiftautosindia.com/services/paint-and-bodyshop" target="_blank" rel="noopener">Paint and bodyshop</a></li>
+        </ul>
+      </article>
+      <article data-panel="3">
+        <h3>Quiet in the city. <br class="d">Open on a clear road.</h3>
+        <p>Valved exhausts, fitted and aligned in our bays. Staged tuning is written and verified by GTTunerz, a specialist a few minutes away in Ghitorni. No power figure is promised before we see the car.</p>
+        <ul>
+          <li><a data-service="exhaust-systems" href="https://upshiftautosindia.com/services/exhaust-systems" target="_blank" rel="noopener">Exhaust systems</a></li>
+          <li><a data-service="tuning" href="https://upshiftautosindia.com/services/tuning" target="_blank" rel="noopener">Tuning with GTTunerz</a></li>
+          <li><a data-service="bespoke-builds" href="https://upshiftautosindia.com/services/bespoke-builds" target="_blank" rel="noopener">Bespoke builds</a></li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="film" id="film">
+  <div class="film-head">
+    <h2 data-drive>Ask which film. You get it in writing.</h2>
+    <p>Your estimate names the exact film, its thickness and its warranty before you approve the work.</p>
+  </div>
+  <ul class="brands">
+    <li data-drive><h3>Refyned</h3><p><strong>Exclusive installer for South Delhi and Gurgaon.</strong> NOVA Select, Plus and Signature. 190 to 215 microns. Six years, eight years, or lifetime on Refyned's terms.</p></li>
+    <li data-drive><h3>Garware</h3><p>Plus, Premium and Titanium. 175 to 195 microns. Five years, eight years and lifetime.</p></li>
+    <li data-drive><h3>UltraGuard</h3><p>Clear and satin film from 190 microns. Three to ten years, by series.</p></li>
+    <li data-drive><h3>Avery Dennison</h3><p>Supreme Defense, clear gloss, 8 mil. Up to ten years.</p></li>
+    <li data-drive><h3>SupremeX</h3><p>TPU-Plus, TPU Legends and Titanium X. 190, 216 and 254 microns. Five, eight and ten years.</p></li>
+  </ul>
+  <p class="film-note">Warranty terms are the manufacturer's.</p>
+</section>
+
+<section class="road" id="road" aria-labelledby="road-h">
+  <div class="stage">
+    <div class="road-head">
+      <h2 id="road-h">Your car, <br class="m">stage by stage.</h2>
+      <p>Every job gets a private link on WhatsApp. Nothing to download, nothing to log in to.</p>
+    </div>
+    <div class="sky" aria-hidden="true"><div class="viaduct"></div></div>
+    <ol class="gantries">
+      <li><div class="sign"><b>1</b><h3>Vehicle received</h3><p>Logged, inspected and photographed. Existing marks are recorded.</p></div></li>
+      <li><div class="sign"><b>2</b><h3>Estimate prepared</h3><p>An itemised estimate appears on your link.</p></div></li>
+      <li><div class="sign"><b>3</b><h3>Work approved</h3><p>You approve it with one tap. Nothing starts before this.</p></div></li>
+      <li><div class="sign"><b>4</b><h3>Work in progress</h3><p>The car is in the bays. Photos can appear as the work moves on.</p></div></li>
+      <li><div class="sign"><b>5</b><h3>Quality check</h3><p>Every panel and edge is checked under the light.</p></div></li>
+      <li><div class="sign"><b>6</b><h3>Ready for pickup</h3><p>A message, not a chase. Collect it, or ask about delivery.</p></div></li>
+      <li><div class="sign"><b>7</b><h3>Delivered</h3><p>The car is back with you. The record of the job stays on the link.</p></div></li>
+    </ol>
+    <div class="tarmac" aria-hidden="true"><div class="dashes"></div></div>
+    <div class="runner" aria-hidden="true">
+      <img src="/img/side.avif" alt="" width="1600" height="600" loading="lazy">
+      <div class="wheel"><img src="/img/wheel-r.avif" alt="" loading="lazy" width="260" height="260"><img class="blur" src="/img/blur-r.avif" alt="" loading="lazy" width="260" height="260"></div>
+      <div class="wheel"><img src="/img/wheel-f.avif" alt="" loading="lazy" width="260" height="260"><img class="blur" src="/img/blur-f.avif" alt="" loading="lazy" width="260" height="260"></div>
+    </div>
+  </div>
+</section>
+
+<section class="limits" id="limits">
+  <picture aria-hidden="true"><img src="/img/macro.avif" alt="" loading="lazy" width="1920" height="1080"></picture>
+  <div class="limits-in">
+    <h2 data-drive>What it will not do.</h2>
+    <dl>
+      <div data-drive><dt>Film will not stop a dent.</dt><dd>It takes chips and scratches, not a heavy impact. It does not fix damage already in the paint either.</dd></div>
+      <div data-drive><dt>A coating will not stop a stone chip.</dt><dd>It adds gloss and makes washing faster. Stopping chips is what film is for.</dd></div>
+      <div data-drive><dt>A tune will not hide a fault.</dt><dd>It shows up weaknesses that are already there, so the car is checked first.</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="workshop" id="workshop">
+  <div>
+    <h2 data-drive>The workshop we wished existed.</h2>
+    <p>Harman and Akash started Upshift Autos in 2020 for owners who want the work done to a standard they can check. It all happens in our own workshop in Ghitorni, on the Delhi and Gurgaon border.</p>
+  </div>
+  <div class="index">
+    <h3>Thirteen services</h3>
+    <ul>
+      <li><a data-service="paint-protection-film" href="https://upshiftautosindia.com/services/paint-protection-film" target="_blank" rel="noopener">Paint protection film</a></li>
+      <li><a data-service="colour-and-matte-ppf" href="https://upshiftautosindia.com/services/colour-and-matte-ppf" target="_blank" rel="noopener">Colour and matte PPF</a></li>
+      <li><a data-service="paint-correction" href="https://upshiftautosindia.com/services/paint-correction" target="_blank" rel="noopener">Paint correction</a></li>
+      <li><a data-service="graphene-coating" href="https://upshiftautosindia.com/services/graphene-coating" target="_blank" rel="noopener">Graphene coating</a></li>
+      <li><a data-service="detailing-and-interior" href="https://upshiftautosindia.com/services/detailing-and-interior" target="_blank" rel="noopener">Detailing and interior</a></li>
+      <li><a data-service="carbon-fibre" href="https://upshiftautosindia.com/services/carbon-fibre" target="_blank" rel="noopener">Carbon fibre</a></li>
+      <li><a data-service="vinyl-wraps" href="https://upshiftautosindia.com/services/vinyl-wraps" target="_blank" rel="noopener">Vinyl wraps</a></li>
+      <li><a data-service="body-kits-and-styling" href="https://upshiftautosindia.com/services/body-kits-and-styling" target="_blank" rel="noopener">Body kits and styling</a></li>
+      <li><a data-service="paint-and-bodyshop" href="https://upshiftautosindia.com/services/paint-and-bodyshop" target="_blank" rel="noopener">Paint and bodyshop</a></li>
+      <li><a data-service="exhaust-systems" href="https://upshiftautosindia.com/services/exhaust-systems" target="_blank" rel="noopener">Exhaust systems</a></li>
+      <li><a data-service="tuning" href="https://upshiftautosindia.com/services/tuning" target="_blank" rel="noopener">Tuning</a></li>
+      <li><a data-service="bespoke-builds" href="https://upshiftautosindia.com/services/bespoke-builds" target="_blank" rel="noopener">Bespoke builds</a></li>
+      <li><a data-service="dashcam-integration" href="https://upshiftautosindia.com/services/dashcam-integration" target="_blank" rel="noopener">Dashcam integration</a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="quote" id="quote">
+  <div class="quote-main">
+    <h2 data-drive>One message starts the build.</h2>
+    <p>There is no price list, because the same service is a different job on a different car. Send the car, the work and a photo. You get an itemised quote before anything starts.</p>
+    <form id="quote-form">
+      <label for="car">Your car</label>
+      <input id="car" name="car" autocomplete="off" placeholder="Make, model and year" maxlength="60">
+      <fieldset><legend>The work</legend>
+        <label><input type="checkbox" name="work" value="paint protection"><span>Paint protection</span></label>
+        <label><input type="checkbox" name="work" value="styling"><span>Styling</span></label>
+        <label><input type="checkbox" name="work" value="paint and bodyshop"><span>Paint and bodyshop</span></label>
+        <label><input type="checkbox" name="work" value="performance"><span>Performance</span></label>
+      </fieldset>
+      <output id="msg" for="car">Hi Upshift, I'd like a quote. I'll send a photo next.</output>
+      <a class="btn btn-lamp" id="send" href="https://wa.me/919800051117" target="_blank" rel="noopener">WhatsApp the workshop</a>
+    </form>
+  </div>
+  <address>
+    <div><h3>Ghitorni, New Delhi</h3>
+      <p>Khasra No. 564/2, ground floor, near Bakshi Farm Road, Anand Gram, Ghitorni, New Delhi 110030</p>
+      <p>Monday and Wednesday to Sunday, 11 am to 7 pm. Closed Tuesdays.</p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination=Upshift+Autos+Ghitorni+New+Delhi" target="_blank" rel="noopener">Get directions</a></p>
+      <p><a href="tel:+919650079072">+91 96500 79072</a></p>
+      <p><a href="mailto:contact@upshiftautosindia.com">contact@upshiftautosindia.com</a></p></div>
+    <div><h3>Gurgaon franchise</h3>
+      <p>The Bay Automotive, Sector 84, Gurugram</p>
+      <p><a href="tel:+917669277177">+91 76692 77177</a></p></div>
+  </address>
+</section>
+</main>
+
+<footer>
+  <p class="foot-lead">This is a private design concept, not the live Upshift Autos website.</p>
+  <p>Every fact here comes from <a href="https://upshiftautosindia.com/" target="_blank" rel="noopener">upshiftautosindia.com</a>, read on 23 December 2026. The Google rating is the one shown there, 4.8 from 39 reviews. No prices, reviews or results have been added. Service links open the live site.</p>
+  <p>The car is a computer render, not a customer's car or a finished job. Model: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept" target="_blank" rel="noopener">Car Concept</a>, Khronos glTF Sample Assets, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>, with new paint, parts and lighting. Brand names belong to their owners.</p>
+  <ul>
+    <li><a href="https://www.instagram.com/upshiftautos" target="_blank" rel="noopener">Instagram</a></li>
+    <li><a href="https://www.facebook.com/upshiftautos2020/" target="_blank" rel="noopener">Facebook</a></li>
+  </ul>
+</footer>
+<script type="module" src="/src/main.js"></script>
+</body>
+</html>
